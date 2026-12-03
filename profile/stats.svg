@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Green hats&#39; GitHub Stats, Rank: C+</title>
+        <title id="titleId">Greenhats&#39; GitHub Stats, Rank: C+</title>
         <desc id="descId">Total Stars Earned: 12, Total Commits  (last year) : 237, Total PRs: 9, Total Issues: 1, Contributed to (last year): 4</desc>
         <style>
           .header {
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Green hats&#39; GitHub Stats</text>
+      >Greenhats&#39; GitHub Stats</text>
     </g>
       </g>
     
