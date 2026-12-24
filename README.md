@@ -4,16 +4,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=7AA2F7&center=true&vCenter=true&width=680&lines=Learning+by+building;Turning+ideas+into+working+tools;Learning+AI+agents+with+passion;Exploring+AI%2C+desktop+%26+robotics" alt="Learning by building; Turning ideas into working tools; Learning AI agents with passion; Exploring AI, desktop and robotics" />
 </a>
 
-[![Email](https://img.shields.io/badge/Email-22470456%40qq.com-168DE2?style=flat-square&logo=maildotru&logoColor=white)](mailto:22470456@qq.com)
+[![Email](https://img.shields.io/badge/Email-greenhatsdev%40gmail.com-168DE2?style=flat-square&logo=maildotru&logoColor=white)](mailto:greenhatsdev@gmail.com)
 [![Blog](https://img.shields.io/badge/Blog-blog.greenhats.dev-0E83CD?style=flat-square&logo=hexo&logoColor=white)](https://blog.greenhats.dev)
 
 </div>
 
 ## 👋 About me
 
-> 学生开发者 <br>
-> 正在尝试 AI Agent、桌面应用、Python 自动化和机器人相关项目。<br>
-> 喜欢把真实需求做成可以运行、可以交付的工具。
+> Student Developer <br>
+> Experimenting with projects in AI agents, desktop apps, Python automation, and robotics. <br>
+> Love turning real-world needs into working, shippable tools.
 
 ## 🧰 Tools I've used
 
