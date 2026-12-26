@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" role="img" aria-labelledby="title desc">
+  <title id="title">Greenhats</title>
+  <desc id="desc">Greenhats — Learning AI agents, Go, and native apps.</desc>
+  <rect x="0.75" y="0.75" width="838.5" height="194.5" rx="12" fill="#121418" stroke="#2b2f3a" stroke-width="1.2"/>
+
+  <!-- GREENHATS ASCII Wordmark -->
+  <g fill="#f3f5f8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.4" font-weight="700">
+    <text x="42" y="56.0" xml:space="preserve"> ██████╗ ██████╗ ███████╗███████╗███╗   ██╗██╗  ██╗ █████╗ ████████╗███████╗</text>
+    <text x="42" y="64.5" xml:space="preserve">██╔════╝ ██╔══██╗██╔════╝██╔════╝████╗  ██║██║  ██║██╔══██╗╚══██╔══╝██╔════╝</text>
+    <text x="42" y="73.0" xml:space="preserve">██║  ███╗██████╔╝█████╗  █████╗  ██╔██╗ ██║███████║███████║   ██║   ███████╗</text>
+    <text x="42" y="81.5" xml:space="preserve">██║   ██║██╔══██╗██╔══╝  ██╔══╝  ██║╚██╗██║██╔══██║██╔══██║   ██║   ╚════██║</text>
+    <text x="42" y="90.0" xml:space="preserve">╚██████╔╝██║  ██║███████╗███████╗██║ ╚████║██║  ██║██║  ██║   ██║   ███████║</text>
+    <text x="42" y="98.5" xml:space="preserve"> ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝</text>
+  </g>
+
+  <!-- Minimal 2-line terminal tagline -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    <text x="42" y="136" fill="#a8b0be"><tspan fill="#38f296" font-weight="700">$</tspan> Learning <tspan fill="#f3f5f8" font-weight="600">AI Agents</tspan>, <tspan fill="#f3f5f8" font-weight="600">Go</tspan> &amp; <tspan fill="#f3f5f8" font-weight="600">Native Apps</tspan></text>
+    <text x="42" y="160" fill="#a8b0be"><tspan fill="#38f296" font-weight="700">$</tspan> Turning real-world ideas into shippable tools</text>
+  </g>
+
+  <!-- Signature Green-Hat ASCII Portrait -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.6" font-weight="600">
+    <text x="636" y="26.0" xml:space="preserve"><tspan fill="#8b94a6">                      </tspan><tspan fill="#38f296">+++++++</tspan><tspan fill="#f3f5f8">#</tspan></text>
+    <text x="636" y="33.1" xml:space="preserve"><tspan fill="#8b94a6">                 </tspan><tspan fill="#38f296">++++++++++++++++</tspan></text>
+    <text x="636" y="40.2" xml:space="preserve"><tspan fill="#8b94a6">              </tspan><tspan fill="#38f296">+++++++++++++++++++++</tspan></text>
+    <text x="636" y="47.3" xml:space="preserve"><tspan fill="#8b94a6">           </tspan><tspan fill="#ffffff">@@</tspan><tspan fill="#38f296">+++++++++++++++++++++++</tspan></text>
+    <text x="636" y="54.4" xml:space="preserve"><tspan fill="#8b94a6">         .</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#ffffff">@@@@@@@</tspan><tspan fill="#f3f5f8">###</tspan><tspan fill="#38f296">++++++++++=++++</tspan><tspan fill="#ffffff">@</tspan></text>
+    <text x="636" y="61.5" xml:space="preserve"><tspan fill="#8b94a6">         :.</tspan><tspan fill="#ffffff">@@@@@@@@@@@@</tspan><tspan fill="#f3f5f8">###</tspan><tspan fill="#38f296">+++++===+++</tspan></text>
+    <text x="636" y="68.6" xml:space="preserve"><tspan fill="#8b94a6">      ............</tspan><tspan fill="#f3f5f8">###</tspan><tspan fill="#ffffff">@@@@@@</tspan><tspan fill="#f3f5f8">##</tspan><tspan fill="#38f296">++===+++</tspan></text>
+    <text x="636" y="75.7" xml:space="preserve"><tspan fill="#8b94a6">    ................:::.</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#ffffff">@@@@@@</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#38f296">+=+++</tspan></text>
+    <text x="636" y="82.8" xml:space="preserve"><tspan fill="#8b94a6">  .......:::...........:....</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#ffffff">@@@@</tspan><tspan fill="#38f296">+=++</tspan><tspan fill="#f3f5f8">#</tspan></text>
+    <text x="636" y="89.9" xml:space="preserve"><tspan fill="#ffffff">@</tspan><tspan fill="#8b94a6">.......:</tspan><tspan fill="#f3f5f8">##</tspan><tspan fill="#8b94a6">:.................:...:</tspan><tspan fill="#38f296">+=+</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#ffffff">@@</tspan></text>
+    <text x="636" y="97.0" xml:space="preserve"><tspan fill="#8b94a6">..</tspan><tspan fill="#c9d1df">ooo</tspan><tspan fill="#8b94a6">:.:</tspan><tspan fill="#f3f5f8">##%</tspan><tspan fill="#8b94a6">...........:......:</tspan><tspan fill="#f3f5f8">%%%</tspan><tspan fill="#8b94a6">:::</tspan><tspan fill="#38f296">+</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#ffffff">@@</tspan></text>
+    <text x="636" y="104.1" xml:space="preserve"><tspan fill="#8b94a6">...::..:</tspan><tspan fill="#f3f5f8">%%</tspan><tspan fill="#8b94a6">:.........:</tspan><tspan fill="#f3f5f8">%#%</tspan><tspan fill="#8b94a6">.....:</tspan><tspan fill="#f3f5f8">###%</tspan><tspan fill="#8b94a6">::</tspan><tspan fill="#f3f5f8">#</tspan><tspan fill="#ffffff">@@</tspan><tspan fill="#f3f5f8">#</tspan></text>
+    <text x="636" y="111.2" xml:space="preserve"><tspan fill="#8b94a6">....................</tspan><tspan fill="#f3f5f8">%##</tspan><tspan fill="#8b94a6">:......</tspan><tspan fill="#f3f5f8">%###%</tspan><tspan fill="#8b94a6">::::.</tspan></text>
+    <text x="636" y="118.3" xml:space="preserve"><tspan fill="#8b94a6">....................</tspan><tspan fill="#f3f5f8">##%</tspan><tspan fill="#8b94a6">.......</tspan><tspan fill="#f3f5f8">%####</tspan><tspan fill="#8b94a6">:</tspan></text>
+    <text x="636" y="125.4" xml:space="preserve"><tspan fill="#8b94a6">....................::..:</tspan><tspan fill="#c9d1df">oo</tspan><tspan fill="#8b94a6">:..</tspan><tspan fill="#f3f5f8">%####%</tspan></text>
+    <text x="636" y="132.5" xml:space="preserve"><tspan fill="#8b94a6">.........................</tspan><tspan fill="#c9d1df">ooo</tspan><tspan fill="#8b94a6">..:</tspan><tspan fill="#f3f5f8">####%</tspan></text>
+    <text x="636" y="139.6" xml:space="preserve"><tspan fill="#8b94a6">..............................:</tspan><tspan fill="#f3f5f8">%%</tspan><tspan fill="#8b94a6">:::</tspan></text>
+    <text x="636" y="146.7" xml:space="preserve"><tspan fill="#c9d1df">o</tspan><tspan fill="#8b94a6">:..................................</tspan></text>
+    <text x="636" y="153.8" xml:space="preserve"><tspan fill="#c9d1df">oooooooo</tspan><tspan fill="#8b94a6">::</tspan><tspan fill="#c9d1df">oo</tspan><tspan fill="#8b94a6">:......................</tspan><tspan fill="#f3f5f8">#</tspan></text>
+    <text x="636" y="160.9" xml:space="preserve"><tspan fill="#8b94a6"> </tspan><tspan fill="#c9d1df">ooooooooo</tspan><tspan fill="#f3f5f8">%</tspan><tspan fill="#8b94a6">........................</tspan></text>
+    <text x="636" y="168.0" xml:space="preserve"><tspan fill="#8b94a6">  :</tspan><tspan fill="#f3f5f8">%######%</tspan><tspan fill="#8b94a6">.......................</tspan></text>
+    <text x="636" y="175.1" xml:space="preserve"><tspan fill="#8b94a6">     </tspan><tspan fill="#f3f5f8">%%%%%</tspan><tspan fill="#8b94a6">:....................:.</tspan></text>
+    <text x="636" y="182.2" xml:space="preserve"><tspan fill="#8b94a6">        </tspan><tspan fill="#c9d1df">ooooo</tspan><tspan fill="#8b94a6">::...........::</tspan><tspan fill="#c9d1df">ooo</tspan><tspan fill="#f3f5f8">#</tspan></text>
+  </g>
+</svg>
