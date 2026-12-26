@@ -15,21 +15,41 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate GitHub stats card
+      - name: Generate GitHub stats card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: "username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"
-          path: profile/stats.svg
+          options: "username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&border_radius=12&bg_color=121418&border_color=2b2f3a&title_color=38f296&icon_color=38f296&text_color=e4e7ec&ring_color=38f296"
+          path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
-      - name: Generate top languages card
+      - name: Generate GitHub stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: "username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&border_radius=12&bg_color=ffffff&border_color=d0d7de&title_color=0e7a52&icon_color=0e7a52&text_color=0d1117&ring_color=0e7a52"
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&theme=tokyonight"
-          path: profile/top-langs.svg
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=6&border_radius=12&bg_color=121418&border_color=2b2f3a&title_color=38f296&text_color=e4e7ec"
+          path: profile/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=6&border_radius=12&bg_color=ffffff&border_color=d0d7de&title_color=0e7a52&text_color=0d1117"
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Commit updated cards
         run: |
