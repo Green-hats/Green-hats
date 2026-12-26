@@ -14,7 +14,6 @@
 [![Blog](https://img.shields.io/badge/Blog-blog.greenhats.dev-168de2?style=flat-square&labelColor=121418&logo=hexo&logoColor=white)](https://blog.greenhats.dev)
 [![X](https://img.shields.io/badge/X-@GreenhatsDev-2b2f3a?style=flat-square&labelColor=121418&logo=x&logoColor=white)](https://x.com/GreenhatsDev)
 [![Bilibili](https://img.shields.io/badge/Bilibili-Greenhats-00a1d6?style=flat-square&labelColor=121418&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546858355951922)
-[![Email](https://img.shields.io/badge/Email-greenhatsdev%40gmail.com-ea4335?style=flat-square&labelColor=121418&logo=gmail&logoColor=white)](mailto:greenhatsdev@gmail.com)
 
 </div>
 
@@ -22,14 +21,14 @@
 
 <div align="center">
 
-![Go](https://img.shields.io/badge/Go-121418?style=flat-square&logo=go&logoColor=00ADD8)
-![Rust](https://img.shields.io/badge/Rust-121418?style=flat-square&logo=rust&logoColor=F74C00)
-![Python](https://img.shields.io/badge/Python-121418?style=flat-square&logo=python&logoColor=4B8BBE)
-![TypeScript](https://img.shields.io/badge/TypeScript-121418?style=flat-square&logo=typescript&logoColor=3178C6)
-![Swift](https://img.shields.io/badge/Swift-121418?style=flat-square&logo=swift&logoColor=F05138)
-![FastAPI](https://img.shields.io/badge/FastAPI-121418?style=flat-square&logo=fastapi&logoColor=009688)
-![React](https://img.shields.io/badge/React-121418?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-121418?style=flat-square&logo=docker&logoColor=2496ED)
+![Go](https://img.shields.io/badge/Go-121418?style=for-the-badge&logo=go&logoColor=00ADD8)
+![Rust](https://img.shields.io/badge/Rust-121418?style=for-the-badge&logo=rust&logoColor=F74C00)
+![Python](https://img.shields.io/badge/Python-121418?style=for-the-badge&logo=python&logoColor=4B8BBE)
+![TypeScript](https://img.shields.io/badge/TypeScript-121418?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Swift](https://img.shields.io/badge/Swift-121418?style=for-the-badge&logo=swift&logoColor=F05138)
+![FastAPI](https://img.shields.io/badge/FastAPI-121418?style=for-the-badge&logo=fastapi&logoColor=009688)
+![React](https://img.shields.io/badge/React-121418?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-121418?style=for-the-badge&logo=docker&logoColor=2496ED)
 
 </div>
 
