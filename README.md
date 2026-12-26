@@ -10,10 +10,9 @@
 
 <br />
 
-[![Website](https://img.shields.io/badge/Website-ghats.foo-087f5b?style=flat-square&labelColor=121418&logo=gnubash&logoColor=38f296)](https://ghats.foo)
-[![Blog](https://img.shields.io/badge/Blog-blog.greenhats.dev-168de2?style=flat-square&labelColor=121418&logo=hexo&logoColor=white)](https://blog.greenhats.dev)
-[![X](https://img.shields.io/badge/X-@GreenhatsDev-2b2f3a?style=flat-square&labelColor=121418&logo=x&logoColor=white)](https://x.com/GreenhatsDev)
-[![Bilibili](https://img.shields.io/badge/Bilibili-Greenhats-00a1d6?style=flat-square&labelColor=121418&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546858355951922)
+<p>
+  <a href="https://ghats.foo"><img src="https://img.shields.io/badge/Website-ghats.foo-087f5b?style=flat-square&labelColor=121418&logo=gnubash&logoColor=38f296" alt="Website" /></a>&nbsp;&nbsp;&nbsp;<a href="https://blog.greenhats.dev"><img src="https://img.shields.io/badge/Blog-blog.greenhats.dev-168de2?style=flat-square&labelColor=121418&logo=hexo&logoColor=white" alt="Blog" /></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/GreenhatsDev"><img src="https://img.shields.io/badge/-%40GreenhatsDev-2b2f3a?style=flat-square&labelColor=121418&logo=x&logoColor=white" alt="X" /></a>&nbsp;&nbsp;&nbsp;<a href="https://space.bilibili.com/3546858355951922"><img src="https://img.shields.io/badge/Bilibili-Greenhats-00a1d6?style=flat-square&labelColor=121418&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
+</p>
 
 </div>
 
